@@ -123,10 +123,14 @@ npm run lint
 
 ## Screenshots / Demonstration
 
-> Add screenshots of your running application here before final submission:
-> - Dashboard & Analytics view
-> - Complaint submission form
-> - Complaint details & activity timeline
+### Application Views
+![Screenshot 1](./ss/Screenshot%202026-12-16%20000636.png)
+
+![Screenshot 2](./ss/Screenshot%202026-12-16%20000720.png)
+
+![Screenshot 3](./ss/Screenshot%202026-12-16%20001341.png)
+
+![Screenshot 4](./ss/Screenshot%202026-12-16%20001418.png)
 
 ---
 
